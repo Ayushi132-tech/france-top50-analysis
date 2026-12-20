@@ -14,7 +14,7 @@ st.caption("Audience Sensitivity, Content Compliance & Format Preference")
 # Load dataset
 @st.cache_data
 def load_data():
-    data = pd.read_csv("Atlantic_France.csv")
+    data = pd.read_csv("Atlantic_France_Cleaned.csv")
     data["date"] = pd.to_datetime(
         data["date"], dayfirst=True, errors="coerce"
     )
