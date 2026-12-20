@@ -336,7 +336,7 @@ In Progress:
 
 **Ayushi**
 
-Data Analytics Internship Project
+Data Science Internship Project
 
 GitHub Repository:  
 https://github.com/Ayushi132-tech/france-top50-analysis
